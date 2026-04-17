@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    height: 80vh;
+    width: 80vw;
+    display: flex;
+    justify-content: middle;
+    flex-direction: row;
+    border: 2px solid #000;
+    margin: 100px auto;
+    text-align: center;
+    align-items: start;
+    /* flex-wrap: wrap; */
+    justify-content: space-evenly;
+     /* align-content: space-evenly; */
+} 
+
+section{
+    height: 15%;
+    width: 15%;
+    border: 2px solid #000;
+}
+
+.box3{
+    flex-grow: 2;
+}
+.box7{
+    order: -6;
+}
+.box5{
+    order: -5;
+}
+.box4{
+    order: -4;
+}

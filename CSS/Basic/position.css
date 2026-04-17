@@ -1,0 +1,22 @@
+ img {
+            object-fit: cover;
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border: 1px solid;
+            border-radius: 10px;
+        }
+
+        .img2 {
+            top: 70px;
+            left: 70px;
+        }
+
+        .img3 {
+            top: 140px;
+            left: 140px;
+        }
+
+        img:hover {
+            z-index: 1000;
+        }

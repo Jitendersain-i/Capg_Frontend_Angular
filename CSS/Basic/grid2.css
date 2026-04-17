@@ -1,0 +1,24 @@
+main{
+    height: 80vh;
+    width: 60%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+    gap: 10px; 
+}
+
+.grid{
+    border: 2px solid black;
+    text-align: center;
+    padding: 10px;
+    background-color: lightblue;
+    flex: 1; 
+}
+
+/* 📱 Mobile view */
+@media screen and (min-width: 300px) and (max-width: 500px){
+    main{
+        flex-direction: row; 
+    }
+}
